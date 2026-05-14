@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://beyy2ckh7wm37"]
+
+[ext_resource type="Texture2D" uid="uid://t887hj63lmw2" path="res://Assets/arts/Board.png" id="1_j5yw3"]
+[ext_resource type="Script" uid="uid://tfnndaytre5u" path="res://Scripts/Game.gd" id="1_kldst"]
+[ext_resource type="PackedScene" uid="uid://qet1tfjqc86l" path="res://Scenes/Player.tscn" id="2_kldst"]
+
+[node name="Game" type="Node2D" unique_id=1647591959]
+script = ExtResource("1_kldst")
+
+[node name="Board" type="Sprite2D" parent="." unique_id=565931451]
+position = Vector2(576, 324.00003)
+scale = Vector2(1.436409, 1.4241757)
+texture = ExtResource("1_j5yw3")
+
+[node name="Player" parent="." unique_id=910833978 instance=ExtResource("2_kldst")]
+position = Vector2(48, 126)

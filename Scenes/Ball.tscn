@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bkgsgplmdrdk4"]
+
+[ext_resource type="Texture2D" uid="uid://b6sod08b7rhpf" path="res://Assets/arts/Ball.png" id="1_7nh6h"]
+[ext_resource type="Script" uid="uid://dl8e654i5okk1" path="res://Scripts/Ball.gd" id="1_27lt3"]
+[ext_resource type="Shape2D" uid="uid://cc6n45mtobcyl" path="res://Resources/BallCollisionShape.tres" id="2_eb1ap"]
+
+[node name="Ball" type="Area2D" unique_id=320309878 groups=["stoppable"]]
+script = ExtResource("1_27lt3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=441907713]
+texture = ExtResource("1_7nh6h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=106148307]
+shape = ExtResource("2_eb1ap")

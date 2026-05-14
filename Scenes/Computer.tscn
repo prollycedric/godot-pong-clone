@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cdmtkr7u08mq4"]
+
+[ext_resource type="Texture2D" uid="uid://d2amn7j5h0d1w" path="res://Assets/arts/Computer.png" id="1_jsw5c"]
+
+[node name="Computer" type="Sprite2D" unique_id=437289852]
+texture = ExtResource("1_jsw5c")
